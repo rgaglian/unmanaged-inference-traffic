@@ -1,0 +1,8 @@
+uploads/
+artifacts/
+preferences.md
+__pycache__/
+*.py[cod]
+.DS_Store
+*.tmp
+docs/*.pdf.tmp
